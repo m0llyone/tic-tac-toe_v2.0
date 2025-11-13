@@ -2,7 +2,6 @@
 	import MainMenu from "./scenes/MainMenu";
 	import Matchmaking from "./scenes/Matchmaking";
 	import InGame from "./scenes/InGame";
-
 	import CONFIG from "./config";
   import Phaser from "phaser";
 
